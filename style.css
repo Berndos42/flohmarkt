@@ -1,0 +1,53 @@
+body{
+font-family:Arial;
+background:#f4f4f4;
+margin:0;
+}
+
+header{
+background:#2563eb;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+section{
+max-width:900px;
+margin:auto;
+padding:20px;
+}
+
+.form input,
+.form textarea{
+display:block;
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+button{
+background:#16a34a;
+color:white;
+border:none;
+padding:10px 15px;
+cursor:pointer;
+}
+
+.item{
+background:white;
+padding:15px;
+margin-top:15px;
+border-radius:10px;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+.item img{
+max-width:200px;
+display:block;
+margin-bottom:10px;
+}
+
+.price{
+color:green;
+font-weight:bold;
+}

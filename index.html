@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Mein Flohmarkt</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Mein Online Flohmarkt</h1>
+<p>Kaufen & Verkaufen von gebrauchten Dingen</p>
+</header>
+
+<section class="form">
+
+<h2>Artikel verkaufen</h2>
+
+<input id="title" placeholder="Titel">
+<input id="price" placeholder="Preis €">
+<input id="image" placeholder="Bild URL">
+<textarea id="desc" placeholder="Beschreibung"></textarea>
+
+<button onclick="addItem()">Artikel einstellen</button>
+
+</section>
+
+<section>
+
+<h2>Alle Artikel</h2>
+<input id="search" placeholder="Suche..." onkeyup="searchItems()">
+
+<div id="items"></div>
+
+</section>
+
+<script src="app.js"></script>
+
+</body>
+</html>
